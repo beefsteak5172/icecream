@@ -2476,20 +2476,20 @@ input:focus,textarea:focus{outline:3px solid rgba(127,176,105,.55);border-color:
   setTimeout(function(){
     var a=document.getElementById('app');
     if(!a || !/載入中/.test(a.textContent||'')) return;
-    a.innerHTML='<div style="max-width:520px;margin:0 auto;padding:42px 22px;text-align:center;font-family:system-ui,Microsoft JhengHei,sans-serif;line-height:1.8;color:#292524"><h2 style="margin:0 0 12px">餐點進度</h2><p>LINE 登入頁沒有正常回應，請按下面按鈕重新開啟。</p><a href="https://liff.line.me/待新建LIFF?go=progress" style="display:block;background:#078f44;color:#fff;text-decoration:none;border-radius:12px;padding:13px 16px;font-weight:800;margin:14px 0">重新從 LINE 開啟餐點進度</a><a href="https://beefsteak5172.github.io/icecream/index.html" style="color:#078f44">回到點餐首頁</a><p style="font-size:14px;color:#78716c;margin-top:22px">若仍無法開啟，請先關閉目前頁面，再從 LINE 聊天室重新點選。</p></div>';
+    a.innerHTML='<div style="max-width:520px;margin:0 auto;padding:42px 22px;text-align:center;font-family:system-ui,Microsoft JhengHei,sans-serif;line-height:1.8;color:#292524"><h2 style="margin:0 0 12px">餐點進度</h2><p>LINE 登入頁沒有正常回應，請按下面按鈕重新開啟。</p><a href="https://liff.line.me/2013489938-BfxxyUXA?go=progress" style="display:block;background:#078f44;color:#fff;text-decoration:none;border-radius:12px;padding:13px 16px;font-weight:800;margin:14px 0">重新從 LINE 開啟餐點進度</a><a href="https://beefsteak5172.github.io/icecream/index.html" style="color:#078f44">回到點餐首頁</a><p style="font-size:14px;color:#78716c;margin-top:22px">若仍無法開啟，請先關閉目前頁面，再從 LINE 聊天室重新點選。</p></div>';
   },5000);
 })();
 </script>
 <div id="toast"></div>
 <script>
-const LIFF_ID='待新建LIFF';
+const LIFF_ID='2013489938-BfxxyUXA';
 // icecream Worker 代理已部署（2026-12-28 切正式）：請求經代理轉送後端，前端不含後端網址。
 const PROXY_ENDPOINT='https://icecream-proxy.tobehonesttw.workers.dev';
 const TAX=0.05, STORE='冰好日', IMG='./images/';      // 菜單圖片放在 GitHub icecream 的 img 資料夾，檔名與店裡後台相同
 // 雲端菜單沒帶圖片檔名的品項（POS 圖片是內嵌的），用 storeItemId 對應 GitHub img 資料夾的檔名。POS 之後有送檔名就優先用 POS 的。
 const IMGMAP={m001:"m001.jpg",m002:"m002.jpg",m003:"m003.jpg",m004:"m004.jpg",m005:"m005.jpg",m006:"m006.jpg",m025:"m025.jpg",m026:"m026.jpg",m027:"m027.jpg",m028:"m028.jpg",m029:"m029.jpg",m030:"m030.jpg",m031:"m031.jpg",m032:"m032.jpg",m033:"m033.jpg",m034:"m034.jpg",m035:"m035.jpg",m036:"m036.jpg",m037:"m037.jpg",m038:"m038.jpg",m039:"m039.jpg",m040:"m040.jpg",m007:"m007.jpg",m008:"m008.jpg",m009:"m009.jpg",m010:"m010.jpg",m011:"m011.jpg",m012:"m012.jpg",m041:"m041.jpg",m042:"m042.jpg",m043:"m043.jpg",m044:"m044.jpg",m045:"m045.jpg",m046:"m046.jpg",m047:"m047.jpg",m048:"m048.jpg",m049:"m049.jpg",m050:"m050.jpg",m051:"m051.jpg",m052:"m052.jpg",m053:"m053.jpg",m054:"m054.jpg",m055:"m055.jpg",m056:"m056.jpg",m013:"m013.jpg",m014:"m014.jpg",m015:"m015.jpg",m016:"m016.jpg",m017:"m017.jpg",m018:"m018.jpg",m057:"m057.jpg",m058:"m058.jpg",m059:"m059.jpg",m060:"m060.jpg",m061:"m061.jpg",m062:"m062.jpg",m063:"m063.jpg",m064:"m064.jpg",m065:"m065.jpg",m066:"m066.jpg",m067:"m067.jpg",m068:"m068.jpg",m069:"m069.jpg",m070:"m070.jpg",m071:"m071.jpg",m072:"m072.jpg",m019:"m019.jpg",m020:"m020.jpg",m021:"m021.jpg",m022:"m022.jpg",m023:"m023.jpg",m024:"m024.jpg",m073:"m073.jpg",m074:"m074.jpg",m075:"m075.jpg",m076:"m076.jpg",m077:"m077.jpg",m078:"m078.jpg",m079:"m079.jpg",m080:"m080.jpg",m081:"m081.jpg",m082:"m082.jpg",m083:"m083.jpg",m084:"m084.jpg",m085:"m085.jpg",m086:"m086.jpg",m087:"m087.jpg",m088:"m088.jpg",m089:"m089.jpg",m090:"m090.jpg",m091:"m091.jpg",m092:"m092.jpg",m093:"m093.jpg",m094:"m094.jpg",m095:"m095.jpg",m096:"m096.jpg",m097:"m097.jpg",m098:"m098.jpg",m099:"m099.jpg",m100:"m100.jpg"};
 // 官方帳號加好友網址（v13 起外帶不再要求加好友，這個只留給「加入好友」按鈕備用）
-const OA_URL='https://line.me/R/ti/p/@待新建';
+const OA_URL='https://line.me/R/ti/p/@206gbbkj';
 const STORE_PHONE='', STORE_ADDR='';
 const REVIEW_URL=''; // 冰好日 Google 商家評論連結待用戶提供，留空不顯示   // 貼上 Google 評論連結（Google 商家→取得更多評論→複製連結）；留空就不顯示「給我們評價」   // v52：填店家電話／地址後，進度頁才會出現「撥打電話」「導航到店」按鈕（留空就不顯示）
 const VER='2026-12-10-v53-progress-pinbar';   // 版本號：改檔就改這裡，歡迎畫面左下會顯示，用來確認載到的是不是新檔
@@ -3251,7 +3251,7 @@ $('app').addEventListener('click',e=>{
   if(d.act==='contact'){
     const d0=S.done||{},no=String(d0.orderNumber||'').trim(),pickupNo=pickNoOf(no);
     const uploadUrl=(!S.table&&no)?'\n匯款上傳：\nhttps://liff.line.me/'+LIFF_ID+'?go=payment_upload&orderNo='+encodeURIComponent(no):'';const message='您好，我的訂單有問題，請協助處理。\n訂單編號：'+no+(pickupNo?'\n取餐號：'+pickupNo:'')+uploadUrl;
-    const url='https://line.me/R/oaMessage/'+encodeURIComponent('@待新建')+'/?'+encodeURIComponent(message);
+    const url='https://line.me/R/oaMessage/'+encodeURIComponent('@206gbbkj')+'/?'+encodeURIComponent(message);
     try{if(typeof liff!=='undefined'&&liff.openWindow)liff.openWindow({url,external:true});else location.href=url}catch(x){location.href=url}
     return;
   }
