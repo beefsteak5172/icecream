@@ -3178,9 +3178,10 @@
    "price": 40,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-01.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-01.jpg"
   },
   {
    "id": "A002",
@@ -3189,9 +3190,10 @@
    "price": 10,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-02.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-02.jpg"
   },
   {
    "id": "A003",
@@ -3200,9 +3202,10 @@
    "price": 10,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-03.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-03.jpg"
   },
   {
    "id": "A004",
@@ -3211,9 +3214,10 @@
    "price": 15,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-04.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-04.jpg"
   },
   {
    "id": "A005",
@@ -3222,9 +3226,10 @@
    "price": 10,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-05.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-05.jpg"
   },
   {
    "id": "A006",
@@ -3233,9 +3238,10 @@
    "price": 20,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-06.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-06.jpg"
   },
   {
    "id": "A007",
@@ -3244,9 +3250,10 @@
    "price": 15,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-07.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-07.jpg"
   },
   {
    "id": "A008",
@@ -3255,9 +3262,10 @@
    "price": 10,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-08.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-08.jpg"
   },
   {
    "id": "A009",
@@ -3266,9 +3274,10 @@
    "price": 20,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-09.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-09.jpg"
   },
   {
    "id": "A010",
@@ -3277,9 +3286,10 @@
    "price": 30,
    "category": "加購",
    "active": true,
-   "image": "",
+   "image": "./images/addon-10.jpg",
    "allergens": [],
-   "soldOut": false
+   "soldOut": false,
+   "img": "./images/addon-10.jpg"
   }
  ]
 }

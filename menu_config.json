@@ -1072,71 +1072,81 @@
    "id": "addon-1",
    "name": "加一球冰淇淋",
    "price": 40,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-01.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-01.jpg"
   },
   {
    "id": "addon-2",
    "name": "巧克力醬",
    "price": 10,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-02.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-02.jpg"
   },
   {
    "id": "addon-3",
    "name": "焦糖醬",
    "price": 10,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-03.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-03.jpg"
   },
   {
    "id": "addon-4",
    "name": "堅果碎",
    "price": 15,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-04.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-04.jpg"
   },
   {
    "id": "addon-5",
    "name": "彩色糖粒",
    "price": 10,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-05.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-05.jpg"
   },
   {
    "id": "addon-6",
    "name": "脆餅加購",
    "price": 20,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-06.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-06.jpg"
   },
   {
    "id": "addon-7",
    "name": "棉花糖",
    "price": 15,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-07.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-07.jpg"
   },
   {
    "id": "addon-8",
    "name": "餅乾碎",
    "price": 10,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-08.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-08.jpg"
   },
   {
    "id": "addon-9",
    "name": "外帶保冷袋",
    "price": 20,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-09.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-09.jpg"
   },
   {
    "id": "addon-10",
    "name": "乾冰保冷",
    "price": 30,
-   "image": "",
-   "isAvailable": true
+   "image": "./images/addon-10.jpg",
+   "isAvailable": true,
+   "img": "./images/addon-10.jpg"
   }
  ],
  "meta": {
