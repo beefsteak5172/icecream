@@ -2461,6 +2461,10 @@ input:focus,textarea:focus{outline:3px solid rgba(127,176,105,.55);border-color:
 .pg-code{color:var(--deep)}.pg-big{color:var(--tea)}
 .pg-link,.pg-pay,.pg-acts button{background:var(--tea)!important;border-radius:14px;min-height:52px}
 .pg-hold{background:#FFF4E0;color:#8A5A12;border:2px solid #F0D9A8;border-radius:14px}
+/* v55 手機捲動修復：html/body 同時 overflow-x:hidden＋overscroll none 會讓 LINE 內建瀏覽器捲不下去 */
+html{overflow-x:visible!important;overflow-y:visible!important;height:auto!important}
+body{overflow-x:clip!important;overflow-y:visible!important;height:auto!important;overscroll-behavior-y:auto!important;touch-action:pan-y pinch-zoom;-webkit-overflow-scrolling:touch}
+.main{min-height:0}.sh-b{-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 @media (max-width:480px){
  .card{padding:12px;gap:10px}.card .th{width:88px;height:88px}
  .card .tx b{font-size:20px}.card .p{font-size:21px}
@@ -2492,7 +2496,7 @@ const IMGMAP={m001:"m001.jpg",m002:"m002.jpg",m003:"m003.jpg",m004:"m004.jpg",m0
 const OA_URL='https://line.me/R/ti/p/@206gbbkj';
 const STORE_PHONE='', STORE_ADDR='';
 const REVIEW_URL=''; // 冰好日 Google 商家評論連結待用戶提供，留空不顯示   // 貼上 Google 評論連結（Google 商家→取得更多評論→複製連結）；留空就不顯示「給我們評價」   // v52：填店家電話／地址後，進度頁才會出現「撥打電話」「導航到店」按鈕（留空就不顯示）
-const VER='2026-12-30-v54-guest-takeout';   // 版本號：改檔就改這裡，歡迎畫面左下會顯示，用來確認載到的是不是新檔
+const VER='2026-12-30-v55-mobile-scroll';   // 版本號：改檔就改這裡，歡迎畫面左下會顯示，用來確認載到的是不是新檔
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>'$'+Number(n||0).toLocaleString('en-US');
@@ -2921,6 +2925,7 @@ function listHtml(){const items=S.menu.items.filter(matches);
 function chipsHtml(){const sr=!!S.q.trim();return cats().map(c=>`<button class="chip ${!sr&&c===S.cat?'on':''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('')}
 function fixHh(){const h=document.querySelector('header');if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')}
 function render(){
+  const _hero=document.getElementById('ice-hero');if(_hero)_hero.style.display=S.started?'none':'';
   if(!S.started){$('app').innerHTML=welcome();return}
   const n=S.cart.reduce((s,l)=>s+l.qty,0);
   $('app').innerHTML=`<header class="hdr"><div><input class="srch" id="q" type="search" placeholder="🔍 搜尋菜單（例如：香草冰淇淋、草莓冰淇淋）" value="${esc(S.q)}" autocomplete="off"></div><button class="mebtn" data-act="me">👤 我的點數</button></header>
@@ -3223,7 +3228,7 @@ $('app').addEventListener('click',e=>{
   if(d.act==='start'){   // 2026-12-07：還不是好友就先加好友，之後傳驗證碼才帶得過去
     S.started=true;
     if(KIOSK){try{const el=document.documentElement,f=el.requestFullscreen||el.webkitRequestFullscreen;if(f){const r=f.call(el);if(r&&r.catch)r.catch(()=>{})}}catch(x){}}   // 只有電腦／平板才進全螢幕，手機不強制
-    if(PHONE){try{const el=document.documentElement,f=el.requestFullscreen||el.webkitRequestFullscreen;if(f){const r=f.call(el,{navigationUI:'hide'});if(r&&r.catch)r.catch(()=>{})}}catch(x){}}   // 手機：盡量隱藏上方手機狀態列；LINE 不允許就維持原樣（退出全螢幕不會關頁面）
+    // v55：手機不進全螢幕（LINE 內建瀏覽器全螢幕會鎖住畫面、菜單捲不下去）
     return render()}
   if(d.re!==undefined){const o=((S.me&&S.me.data&&S.me.data.orders)||[])[+d.re];if(o)reorderApply(o);return}
   if(d.cat!==undefined){S.cat=d.cat;S.q='';return render()}
