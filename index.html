@@ -2492,7 +2492,7 @@ const IMGMAP={m001:"m001.jpg",m002:"m002.jpg",m003:"m003.jpg",m004:"m004.jpg",m0
 const OA_URL='https://line.me/R/ti/p/@206gbbkj';
 const STORE_PHONE='', STORE_ADDR='';
 const REVIEW_URL=''; // 冰好日 Google 商家評論連結待用戶提供，留空不顯示   // 貼上 Google 評論連結（Google 商家→取得更多評論→複製連結）；留空就不顯示「給我們評價」   // v52：填店家電話／地址後，進度頁才會出現「撥打電話」「導航到店」按鈕（留空就不顯示）
-const VER='2026-12-10-v53-progress-pinbar';   // 版本號：改檔就改這裡，歡迎畫面左下會顯示，用來確認載到的是不是新檔
+const VER='2026-12-30-v54-guest-takeout';   // 版本號：改檔就改這裡，歡迎畫面左下會顯示，用來確認載到的是不是新檔
 const $=id=>document.getElementById(id);
 const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money=n=>'$'+Number(n||0).toLocaleString('en-US');
@@ -3167,8 +3167,12 @@ async function submit(){
     const rr=await refreshMenu(true);       // v14：送單前再確認一次菜單。有品項剛下架／售完就先擋下來，讓客人看過購物車再送
     if(rr.changed){S.busy=false;S.err=(rr.removed.length?'「'+[...new Set(rr.removed)].join('、')+'」剛售完或下架，已從購物車移除。':'菜單剛更新。')+'請確認購物車後，再按一次送出。';sheet();return}
     // text/plain 避免 CORS 預檢；GAS 端以 e.postData.contents 解析
+    // v54：LINE 登入過期/token 失效不再擋外帶，自動改訪客識別送單（仍 HOLD 驗證碼防亂單）
+    let _tk='';try{_tk=(typeof liff!=='undefined'&&liff.getIDToken&&liff.getIDToken())||''}catch(e){}
+    if(_tk){try{const _exp=JSON.parse(atob(_tk.split('.')[1].replace(/-/g,'+').replace(/_/g,'/'))).exp;if(_exp&&_exp*1000<Date.now()+30000)_tk=''}catch(e){_tk=''}}
+    if(!_tk&&!GUEST&&!DEMO)guestMode();
     const payload={
-      action:'submit_line_order',idToken:(typeof liff!=='undefined'&&liff.getIDToken&&liff.getIDToken())||'',menuVersion:S.menu.menuVersion,lineUserId:S.user.id,lineName:GUEST?(f.name||'訪客'):S.user.name,
+      action:'submit_line_order',idToken:_tk,menuVersion:S.menu.menuVersion,lineUserId:S.user.id,lineName:GUEST?(f.name||'訪客'):S.user.name,
       table:S.table,customerName:f.name,customerPhone:f.phone,pickupDate:S.table?'':S.opts.slot.date,pickupTime:S.table?'':S.opts.slot.time,note:f.note,
       orderType:S.table?undefined:f.orderType,agreeVer:S.table?undefined:((S.opts.agree||{})[f.orderType]||''),courierCompany:(!S.table&&f.orderType==='delivery')?f.courier:undefined,courierOther:(!S.table&&f.orderType==='delivery'&&f.courier==='其他')?f.courierOther:undefined,
       lines:S.cart.map(l=>({itemId:l.itemId,sizeId:l.size||undefined,sizeIds:(l.sizeIds&&l.sizeIds.length)?l.sizeIds:undefined,optionIds:l.optionIds||[],addonIds:l.addonIds||[],share:l.share||undefined,quantity:l.qty}))};
@@ -3177,8 +3181,14 @@ async function submit(){
       pendingSubmitPayload=payloadKey;pendingSubmitFingerprint=fingerprint;pendingSubmitRequestId=secureRequestId();
       try{if(fingerprint)sessionStorage.setItem('icecream_pending_submit_v1',JSON.stringify({fingerprint:fingerprint,id:pendingSubmitRequestId}));else sessionStorage.removeItem('icecream_pending_submit_v1')}catch(e){}
     }else pendingSubmitPayload=payloadKey;
-    const res=await fetch(PROXY_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({},payload,{clientRequestId:pendingSubmitRequestId}))});
-    const r=await res.json();
+    let res=await fetch(PROXY_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({},payload,{clientRequestId:pendingSubmitRequestId}))});
+    let r=await res.json();
+    if(!r.ok&&/登入已過期|請從 LINE 開啟/.test(r.message||r.error||'')&&!GUEST){
+      guestMode();payload.idToken='';payload.lineUserId=S.user.id;payload.lineName=f.name||'訪客';
+      pendingSubmitRequestId=secureRequestId();
+      res=await fetch(PROXY_ENDPOINT,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(Object.assign({},payload,{clientRequestId:pendingSubmitRequestId}))});
+      r=await res.json();
+    }
     // 先留在訂單完成畫面，讓客人看見驗證碼並可加入好友傳送；進度頁改由完成畫面的按鈕手動開啟。
     if(r.ok){pendingSubmitPayload='';pendingSubmitFingerprint='';pendingSubmitRequestId='';try{sessionStorage.removeItem('icecream_pending_submit_v1')}catch(e){}S.done=r;recProg(r);S.cart=[];S.sheet='done';S.busy=false;render();return}
     S.err=r.message||r.error||'送出失敗';
