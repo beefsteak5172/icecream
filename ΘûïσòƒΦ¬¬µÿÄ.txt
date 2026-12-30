@@ -1,0 +1,2 @@
+冰好日：店內機解壓到 D:\pos-icecream，雙擊 start_fixed_hardened.bat（全螢幕）。不要直接雙擊 1.html。
+網路版部署到 GitHub Pages icecream 後開 index.html / store.html。

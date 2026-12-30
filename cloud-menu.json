@@ -1,0 +1,3285 @@
+{
+ "menuVersion": "icecream-20261230-28",
+ "sourceUpdatedAt": "2026-12-30",
+ "generatedAt": "2026-12-30",
+ "note": "冰好日暫定菜單 28 項，含稅定價，照片為原創真實冰淇淋照片",
+ "shopName": "冰好日",
+ "items": [
+  {
+   "id": "M001",
+   "storeItemId": "m001",
+   "category": "經典口味",
+   "name": "香草冰淇淋",
+   "rawName": "香草冰淇淋",
+   "basePrice": 60,
+   "image": "m001.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M002",
+   "storeItemId": "m002",
+   "category": "經典口味",
+   "name": "巧克力冰淇淋",
+   "rawName": "巧克力冰淇淋",
+   "basePrice": 70,
+   "image": "m002.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M003",
+   "storeItemId": "m003",
+   "category": "經典口味",
+   "name": "草莓冰淇淋",
+   "rawName": "草莓冰淇淋",
+   "basePrice": 80,
+   "image": "m003.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M004",
+   "storeItemId": "m004",
+   "category": "經典口味",
+   "name": "抹茶冰淇淋",
+   "rawName": "抹茶冰淇淋",
+   "basePrice": 90,
+   "image": "m004.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M005",
+   "storeItemId": "m005",
+   "category": "經典口味",
+   "name": "咖啡冰淇淋",
+   "rawName": "咖啡冰淇淋",
+   "basePrice": 100,
+   "image": "m005.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M006",
+   "storeItemId": "m006",
+   "category": "經典口味",
+   "name": "焦糖冰淇淋",
+   "rawName": "焦糖冰淇淋",
+   "basePrice": 60,
+   "image": "m006.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M007",
+   "storeItemId": "m007",
+   "category": "經典口味",
+   "name": "薄荷巧克力冰淇淋",
+   "rawName": "薄荷巧克力冰淇淋",
+   "basePrice": 70,
+   "image": "m007.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M008",
+   "storeItemId": "m008",
+   "category": "經典口味",
+   "name": "餅乾奶油冰淇淋",
+   "rawName": "餅乾奶油冰淇淋",
+   "basePrice": 80,
+   "image": "m008.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M009",
+   "storeItemId": "m009",
+   "category": "水果口味",
+   "name": "芒果冰淇淋",
+   "rawName": "芒果冰淇淋",
+   "basePrice": 65,
+   "image": "m009.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M010",
+   "storeItemId": "m010",
+   "category": "水果口味",
+   "name": "鳳梨冰淇淋",
+   "rawName": "鳳梨冰淇淋",
+   "basePrice": 75,
+   "image": "m010.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M011",
+   "storeItemId": "m011",
+   "category": "水果口味",
+   "name": "百香果冰淇淋",
+   "rawName": "百香果冰淇淋",
+   "basePrice": 85,
+   "image": "m011.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M012",
+   "storeItemId": "m012",
+   "category": "水果口味",
+   "name": "檸檬冰淇淋",
+   "rawName": "檸檬冰淇淋",
+   "basePrice": 95,
+   "image": "m012.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M013",
+   "storeItemId": "m013",
+   "category": "水果口味",
+   "name": "藍莓冰淇淋",
+   "rawName": "藍莓冰淇淋",
+   "basePrice": 75,
+   "image": "m013.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M014",
+   "storeItemId": "m014",
+   "category": "水果口味",
+   "name": "椰子冰淇淋",
+   "rawName": "椰子冰淇淋",
+   "basePrice": 65,
+   "image": "m014.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M015",
+   "storeItemId": "m015",
+   "category": "茶香堅果",
+   "name": "烏龍茶冰淇淋",
+   "rawName": "烏龍茶冰淇淋",
+   "basePrice": 70,
+   "image": "m015.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M016",
+   "storeItemId": "m016",
+   "category": "茶香堅果",
+   "name": "開心果冰淇淋",
+   "rawName": "開心果冰淇淋",
+   "basePrice": 80,
+   "image": "m016.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M017",
+   "storeItemId": "m017",
+   "category": "茶香堅果",
+   "name": "花生冰淇淋",
+   "rawName": "花生冰淇淋",
+   "basePrice": 100,
+   "image": "m017.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M018",
+   "storeItemId": "m018",
+   "category": "茶香堅果",
+   "name": "芝麻冰淇淋",
+   "rawName": "芝麻冰淇淋",
+   "basePrice": 110,
+   "image": "m018.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M019",
+   "storeItemId": "m019",
+   "category": "茶香堅果",
+   "name": "芋頭冰淇淋",
+   "rawName": "芋頭冰淇淋",
+   "basePrice": 100,
+   "image": "m019.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M020",
+   "storeItemId": "m020",
+   "category": "茶香堅果",
+   "name": "栗子冰淇淋",
+   "rawName": "栗子冰淇淋",
+   "basePrice": 90,
+   "image": "m020.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M021",
+   "storeItemId": "m021",
+   "category": "聖代杯裝",
+   "name": "巧克力聖代",
+   "rawName": "巧克力聖代",
+   "basePrice": 120,
+   "image": "m021.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M022",
+   "storeItemId": "m022",
+   "category": "聖代杯裝",
+   "name": "草莓聖代",
+   "rawName": "草莓聖代",
+   "basePrice": 140,
+   "image": "m022.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M023",
+   "storeItemId": "m023",
+   "category": "聖代杯裝",
+   "name": "芒果聖代",
+   "rawName": "芒果聖代",
+   "basePrice": 160,
+   "image": "m023.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M024",
+   "storeItemId": "m024",
+   "category": "聖代杯裝",
+   "name": "抹茶聖代",
+   "rawName": "抹茶聖代",
+   "basePrice": 180,
+   "image": "m024.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M025",
+   "storeItemId": "m025",
+   "category": "漂浮奶昔",
+   "name": "可樂漂浮",
+   "rawName": "可樂漂浮",
+   "basePrice": 80,
+   "image": "m025.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M026",
+   "storeItemId": "m026",
+   "category": "漂浮奶昔",
+   "name": "咖啡漂浮",
+   "rawName": "咖啡漂浮",
+   "basePrice": 110,
+   "image": "m026.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M027",
+   "storeItemId": "m027",
+   "category": "漂浮奶昔",
+   "name": "巧克力奶昔",
+   "rawName": "巧克力奶昔",
+   "basePrice": 140,
+   "image": "m027.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "M028",
+   "storeItemId": "m028",
+   "category": "漂浮奶昔",
+   "name": "草莓奶昔",
+   "rawName": "草莓奶昔",
+   "basePrice": 80,
+   "image": "m028.jpg",
+   "sizes": [],
+   "groups": [
+    {
+     "groupKey": "sizeChoice",
+     "title": "球數",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "Z1",
+       "name": "單球",
+       "rawName": "單球",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "Z2",
+       "name": "雙球",
+       "rawName": "雙球",
+       "price": 40,
+       "active": true
+      },
+      {
+       "id": "Z3",
+       "name": "三球",
+       "rawName": "三球",
+       "price": 80,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "sweetChoice",
+     "title": "甜筒杯裝",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "S1",
+       "name": "杯裝",
+       "rawName": "杯裝",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "S2",
+       "name": "脆餅甜筒",
+       "rawName": "脆餅甜筒",
+       "price": 15,
+       "active": true
+      },
+      {
+       "id": "S3",
+       "name": "巧克力脆餅甜筒",
+       "rawName": "巧克力脆餅甜筒",
+       "price": 25,
+       "active": true
+      },
+      {
+       "id": "S4",
+       "name": "外帶保冷盒",
+       "rawName": "外帶保冷盒",
+       "price": 30,
+       "active": true
+      }
+     ]
+    },
+    {
+     "groupKey": "iceChoice",
+     "title": "甜度",
+     "required": true,
+     "limit": 1,
+     "options": [
+      {
+       "id": "I1",
+       "name": "正常甜",
+       "rawName": "正常甜",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I2",
+       "name": "少糖",
+       "rawName": "少糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I3",
+       "name": "微糖",
+       "rawName": "微糖",
+       "price": 0,
+       "active": true
+      },
+      {
+       "id": "I4",
+       "name": "無糖",
+       "rawName": "無糖",
+       "price": 0,
+       "active": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "addons": [
+  {
+   "id": "A001",
+   "storeAddonId": "addon-1",
+   "name": "加一球冰淇淋",
+   "price": 40,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  },
+  {
+   "id": "A002",
+   "storeAddonId": "addon-2",
+   "name": "巧克力醬",
+   "price": 10,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  },
+  {
+   "id": "A003",
+   "storeAddonId": "addon-3",
+   "name": "焦糖醬",
+   "price": 10,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  },
+  {
+   "id": "A004",
+   "storeAddonId": "addon-4",
+   "name": "堅果碎",
+   "price": 15,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  },
+  {
+   "id": "A005",
+   "storeAddonId": "addon-5",
+   "name": "彩色糖粒",
+   "price": 10,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  },
+  {
+   "id": "A006",
+   "storeAddonId": "addon-6",
+   "name": "脆餅加購",
+   "price": 20,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  },
+  {
+   "id": "A007",
+   "storeAddonId": "addon-7",
+   "name": "棉花糖",
+   "price": 15,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  },
+  {
+   "id": "A008",
+   "storeAddonId": "addon-8",
+   "name": "餅乾碎",
+   "price": 10,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  },
+  {
+   "id": "A009",
+   "storeAddonId": "addon-9",
+   "name": "外帶保冷袋",
+   "price": 20,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  },
+  {
+   "id": "A010",
+   "storeAddonId": "addon-10",
+   "name": "乾冰保冷",
+   "price": 30,
+   "category": "加購",
+   "active": true,
+   "image": "",
+   "allergens": [],
+   "soldOut": false
+  }
+ ]
+}

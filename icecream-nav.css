@@ -1,0 +1,34 @@
+/* ICECREAM 共用無框側欄 */
+:root{--icecream-nav-w:246px;--icecream-nav-bg:#0c0b0a;--icecream-nav-ink:#f1eadc;--icecream-nav-muted:#9b9488;--icecream-nav-gold:#e6cf9c;--icecream-nav-accent:#c8a45c}
+html.icecream-shell{scroll-padding-left:var(--icecream-nav-w)}
+body.icecream-shell-body{padding-left:var(--icecream-nav-w)!important}
+#icecream-nav{position:fixed;z-index:30000;left:0;top:0;bottom:0;width:var(--icecream-nav-w);padding:28px 18px 22px;background:var(--icecream-nav-bg);color:var(--icecream-nav-ink);font:14px/1.45 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;display:flex;flex-direction:column;overflow:auto;box-sizing:border-box;border:0;box-shadow:none;scrollbar-width:none;}
+#icecream-nav::-webkit-scrollbar{width:0;height:0;display:none}
+#icecream-nav .pn-brand{color:var(--icecream-nav-gold);font:900 22px/1.2 "Noto Serif TC",serif;letter-spacing:.14em;margin:0 10px 2px}
+#icecream-nav .pn-caption{color:var(--icecream-nav-muted);font-size:10px;letter-spacing:.16em;margin:0 10px 24px}
+#icecream-nav .pn-group{color:var(--icecream-nav-muted);font-size:11px;letter-spacing:.13em;margin:16px 10px 5px}
+#icecream-nav a,#icecream-nav button{display:block;width:100%;box-sizing:border-box;text-align:left;text-decoration:none;border:0;background:transparent;color:var(--icecream-nav-ink);padding:9px 10px;border-radius:0;font:700 14px/1.35 inherit;cursor:pointer}
+#icecream-nav a:hover,#icecream-nav a.pn-active,#icecream-nav button:hover{color:var(--icecream-nav-gold);background:#1d1a17}
+#icecream-nav .pn-bottom{margin-top:auto;padding-top:16px}
+#icecream-nav .pn-fs{color:var(--icecream-nav-gold);border-top:1px solid #2b2722;border-radius:0;padding-top:15px}
+#icecream-nav-toggle{display:none;position:fixed;z-index:30002;left:12px;top:12px;width:44px;height:44px;border:0;border-radius:9px;background:#161412;color:var(--icecream-nav-gold);font-size:23px;cursor:pointer;box-shadow:0 4px 18px #0008}
+#icecream-nav-overlay{display:none;position:fixed;z-index:29999;inset:0;background:#0008}
+@media(max-width:800px){
+ body.icecream-shell-body{padding-left:0!important}
+ #icecream-nav{transform:translateX(-101%);transition:transform .22s ease;box-shadow:10px 0 35px #0009}
+ html.icecream-nav-open #icecream-nav{transform:translateX(0)}
+ #icecream-nav-toggle{display:block}
+ html.icecream-nav-open #icecream-nav-overlay{display:block}
+}
+@media(min-width:801px){#icecream-nav-toggle{display:none!important}}
+
+/* 桌面／Chrome Kiosk：左側選單閒置後自動收合，滑到左邊窄條即展開 */
+@media(min-width:801px){
+ html.icecream-nav-collapsed body.icecream-shell-body{padding-left:28px!important}
+ html.icecream-nav-collapsed #icecream-nav{width:28px;padding-left:3px;padding-right:3px;overflow:hidden;transition:width .2s ease,padding .2s ease}
+ html.icecream-nav-collapsed #icecream-nav:hover{width:var(--icecream-nav-w);padding-left:18px;padding-right:18px;overflow:auto}
+ html.icecream-nav-collapsed #icecream-nav>*{opacity:0;visibility:hidden;transition:opacity .12s ease}
+ html.icecream-nav-collapsed #icecream-nav:hover>*{opacity:1;visibility:visible}
+ html.icecream-nav-collapsed #icecream-nav:before{content:'P';position:absolute;top:28px;left:0;width:28px;text-align:center;color:var(--icecream-nav-gold);font-weight:900;font-size:16px;opacity:1;visibility:visible}
+ html.icecream-nav-collapsed #icecream-nav:hover:before{opacity:0;visibility:hidden}
+}

@@ -1,0 +1,1209 @@
+{
+ "menu": [
+  {
+   "title": "經典口味",
+   "description": "",
+   "items": [
+    {
+     "id": "m001",
+     "name": "香草冰淇淋",
+     "itemShortName": "香草冰淇淋",
+     "printShortName": "香草冰淇淋",
+     "price": 60,
+     "description": "香草冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m001.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m002",
+     "name": "巧克力冰淇淋",
+     "itemShortName": "巧克力冰淇淋",
+     "printShortName": "巧克力冰淇淋",
+     "price": 70,
+     "description": "巧克力冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m002.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m003",
+     "name": "草莓冰淇淋",
+     "itemShortName": "草莓冰淇淋",
+     "printShortName": "草莓冰淇淋",
+     "price": 80,
+     "description": "草莓冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m003.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m004",
+     "name": "抹茶冰淇淋",
+     "itemShortName": "抹茶冰淇淋",
+     "printShortName": "抹茶冰淇淋",
+     "price": 90,
+     "description": "抹茶冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m004.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m005",
+     "name": "咖啡冰淇淋",
+     "itemShortName": "咖啡冰淇淋",
+     "printShortName": "咖啡冰淇淋",
+     "price": 100,
+     "description": "咖啡冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m005.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m006",
+     "name": "焦糖冰淇淋",
+     "itemShortName": "焦糖冰淇淋",
+     "printShortName": "焦糖冰淇淋",
+     "price": 60,
+     "description": "焦糖冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m006.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m007",
+     "name": "薄荷巧克力冰淇淋",
+     "itemShortName": "薄荷巧克力冰淇淋",
+     "printShortName": "薄荷巧克力冰淇淋",
+     "price": 70,
+     "description": "薄荷巧克力冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m007.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m008",
+     "name": "餅乾奶油冰淇淋",
+     "itemShortName": "餅乾奶油冰淇淋",
+     "printShortName": "餅乾奶油冰淇淋",
+     "price": 80,
+     "description": "餅乾奶油冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m008.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "水果口味",
+   "description": "",
+   "items": [
+    {
+     "id": "m009",
+     "name": "芒果冰淇淋",
+     "itemShortName": "芒果冰淇淋",
+     "printShortName": "芒果冰淇淋",
+     "price": 65,
+     "description": "芒果冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m009.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m010",
+     "name": "鳳梨冰淇淋",
+     "itemShortName": "鳳梨冰淇淋",
+     "printShortName": "鳳梨冰淇淋",
+     "price": 75,
+     "description": "鳳梨冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m010.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m011",
+     "name": "百香果冰淇淋",
+     "itemShortName": "百香果冰淇淋",
+     "printShortName": "百香果冰淇淋",
+     "price": 85,
+     "description": "百香果冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m011.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m012",
+     "name": "檸檬冰淇淋",
+     "itemShortName": "檸檬冰淇淋",
+     "printShortName": "檸檬冰淇淋",
+     "price": 95,
+     "description": "檸檬冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m012.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m013",
+     "name": "藍莓冰淇淋",
+     "itemShortName": "藍莓冰淇淋",
+     "printShortName": "藍莓冰淇淋",
+     "price": 75,
+     "description": "藍莓冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m013.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m014",
+     "name": "椰子冰淇淋",
+     "itemShortName": "椰子冰淇淋",
+     "printShortName": "椰子冰淇淋",
+     "price": 65,
+     "description": "椰子冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m014.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "茶香堅果",
+   "description": "",
+   "items": [
+    {
+     "id": "m015",
+     "name": "烏龍茶冰淇淋",
+     "itemShortName": "烏龍茶冰淇淋",
+     "printShortName": "烏龍茶冰淇淋",
+     "price": 70,
+     "description": "烏龍茶冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m015.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m016",
+     "name": "開心果冰淇淋",
+     "itemShortName": "開心果冰淇淋",
+     "printShortName": "開心果冰淇淋",
+     "price": 80,
+     "description": "開心果冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m016.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m017",
+     "name": "花生冰淇淋",
+     "itemShortName": "花生冰淇淋",
+     "printShortName": "花生冰淇淋",
+     "price": 100,
+     "description": "花生冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m017.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m018",
+     "name": "芝麻冰淇淋",
+     "itemShortName": "芝麻冰淇淋",
+     "printShortName": "芝麻冰淇淋",
+     "price": 110,
+     "description": "芝麻冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m018.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m019",
+     "name": "芋頭冰淇淋",
+     "itemShortName": "芋頭冰淇淋",
+     "printShortName": "芋頭冰淇淋",
+     "price": 100,
+     "description": "芋頭冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m019.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m020",
+     "name": "栗子冰淇淋",
+     "itemShortName": "栗子冰淇淋",
+     "printShortName": "栗子冰淇淋",
+     "price": 90,
+     "description": "栗子冰淇淋，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m020.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "聖代杯裝",
+   "description": "",
+   "items": [
+    {
+     "id": "m021",
+     "name": "巧克力聖代",
+     "itemShortName": "巧克力聖代",
+     "printShortName": "巧克力聖代",
+     "price": 120,
+     "description": "巧克力聖代，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m021.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m022",
+     "name": "草莓聖代",
+     "itemShortName": "草莓聖代",
+     "printShortName": "草莓聖代",
+     "price": 140,
+     "description": "草莓聖代，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m022.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m023",
+     "name": "芒果聖代",
+     "itemShortName": "芒果聖代",
+     "printShortName": "芒果聖代",
+     "price": 160,
+     "description": "芒果聖代，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m023.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m024",
+     "name": "抹茶聖代",
+     "itemShortName": "抹茶聖代",
+     "printShortName": "抹茶聖代",
+     "price": 180,
+     "description": "抹茶聖代，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m024.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "漂浮奶昔",
+   "description": "",
+   "items": [
+    {
+     "id": "m025",
+     "name": "可樂漂浮",
+     "itemShortName": "可樂漂浮",
+     "printShortName": "可樂漂浮",
+     "price": 80,
+     "description": "可樂漂浮，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m025.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m026",
+     "name": "咖啡漂浮",
+     "itemShortName": "咖啡漂浮",
+     "printShortName": "咖啡漂浮",
+     "price": 110,
+     "description": "咖啡漂浮，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m026.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m027",
+     "name": "巧克力奶昔",
+     "itemShortName": "巧克力奶昔",
+     "printShortName": "巧克力奶昔",
+     "price": 140,
+     "description": "巧克力奶昔，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m027.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    },
+    {
+     "id": "m028",
+     "name": "草莓奶昔",
+     "itemShortName": "草莓奶昔",
+     "printShortName": "草莓奶昔",
+     "price": 80,
+     "description": "草莓奶昔，冰涼綿密、甜而不膩；球數、甜筒或杯裝、配料與甜度自己選。",
+     "hoverDescription": "",
+     "image": "images/m028.jpg",
+     "gallery": [],
+     "ingredients": [],
+     "nutrition": {
+      "protein": 0,
+      "calories": 0,
+      "carbs": 0,
+      "fat": 0
+     },
+     "isAvailable": true,
+     "isHidden": false,
+     "isHoverInfoEnabled": false,
+     "customizations": {
+      "sizeChoice": {
+       "choices": 1
+      },
+      "sweetChoice": {
+       "choices": 1
+      },
+      "iceChoice": {
+       "choices": 1
+      }
+     },
+     "customizationOrder": [
+      "sizeChoice",
+      "sweetChoice",
+      "iceChoice"
+     ]
+    }
+   ]
+  }
+ ],
+ "addons": [
+  {
+   "id": "addon-1",
+   "name": "加一球冰淇淋",
+   "price": 40,
+   "image": "",
+   "isAvailable": true
+  },
+  {
+   "id": "addon-2",
+   "name": "巧克力醬",
+   "price": 10,
+   "image": "",
+   "isAvailable": true
+  },
+  {
+   "id": "addon-3",
+   "name": "焦糖醬",
+   "price": 10,
+   "image": "",
+   "isAvailable": true
+  },
+  {
+   "id": "addon-4",
+   "name": "堅果碎",
+   "price": 15,
+   "image": "",
+   "isAvailable": true
+  },
+  {
+   "id": "addon-5",
+   "name": "彩色糖粒",
+   "price": 10,
+   "image": "",
+   "isAvailable": true
+  },
+  {
+   "id": "addon-6",
+   "name": "脆餅加購",
+   "price": 20,
+   "image": "",
+   "isAvailable": true
+  },
+  {
+   "id": "addon-7",
+   "name": "棉花糖",
+   "price": 15,
+   "image": "",
+   "isAvailable": true
+  },
+  {
+   "id": "addon-8",
+   "name": "餅乾碎",
+   "price": 10,
+   "image": "",
+   "isAvailable": true
+  },
+  {
+   "id": "addon-9",
+   "name": "外帶保冷袋",
+   "price": 20,
+   "image": "",
+   "isAvailable": true
+  },
+  {
+   "id": "addon-10",
+   "name": "乾冰保冷",
+   "price": 30,
+   "image": "",
+   "isAvailable": true
+  }
+ ],
+ "meta": {
+  "sizeChoice": {
+   "title": "球數",
+   "limit": 1
+  },
+  "sweetChoice": {
+   "title": "甜筒杯裝",
+   "limit": 1
+  },
+  "iceChoice": {
+   "title": "甜度",
+   "limit": 1
+  }
+ },
+ "options": {
+  "sizeChoice": [
+   {
+    "name": "單球",
+    "price": 0
+   },
+   {
+    "name": "雙球",
+    "price": 40
+   },
+   {
+    "name": "三球",
+    "price": 80
+   }
+  ],
+  "sweetChoice": [
+   {
+    "name": "杯裝",
+    "price": 0
+   },
+   {
+    "name": "脆餅甜筒",
+    "price": 15
+   },
+   {
+    "name": "巧克力脆餅甜筒",
+    "price": 25
+   },
+   {
+    "name": "外帶保冷盒",
+    "price": 30
+   }
+  ],
+  "iceChoice": [
+   {
+    "name": "正常甜",
+    "price": 0
+   },
+   {
+    "name": "少糖",
+    "price": 0
+   },
+   {
+    "name": "微糖",
+    "price": 0
+   },
+   {
+    "name": "無糖",
+    "price": 0
+   }
+  ]
+ },
+ "updatedAt": "2026-12-30"
+}
