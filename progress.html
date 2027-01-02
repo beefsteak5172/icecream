@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-TW"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>冰好日 LINE 點餐</title>
+<title>冰好日 LINE 訂購</title>
 <script src="https://static.line-scdn.net/liff/edge/2/sdk.js"></script>
 <script>//---------------------------------------------------------------------
 //
@@ -2383,7 +2383,7 @@ img{-webkit-user-drag:none;user-drag:none}
   setTimeout(function(){
     var a=document.getElementById('app');
     if(!a || !/載入中/.test(a.textContent||'')) return;
-    a.innerHTML='<div style="max-width:520px;margin:0 auto;padding:42px 22px;text-align:center;font-family:system-ui,Microsoft JhengHei,sans-serif;line-height:1.8;color:#292524"><h2 style="margin:0 0 12px">餐點進度</h2><p>LINE 登入頁沒有正常回應，請按下面按鈕重新開啟。</p><a href="https://liff.line.me/待新建LIFF?go=progress" style="display:block;background:#078f44;color:#fff;text-decoration:none;border-radius:12px;padding:13px 16px;font-weight:800;margin:14px 0">重新從 LINE 開啟餐點進度</a><a href="https://beefsteak5172.github.io/icecream/index.html" style="color:#078f44">回到點餐首頁</a><p style="font-size:12px;color:#78716c;margin-top:22px">若仍無法開啟，請先關閉目前頁面，再從 LINE 聊天室重新點選。</p></div>';
+    a.innerHTML='<div style="max-width:520px;margin:0 auto;padding:42px 22px;text-align:center;font-family:system-ui,Microsoft JhengHei,sans-serif;line-height:1.8;color:#292524"><h2 style="margin:0 0 12px">餐點進度</h2><p>LINE 登入頁沒有正常回應，請按下面按鈕重新開啟。</p><a href="https://liff.line.me/待新建LIFF?go=progress" style="display:block;background:#078f44;color:#fff;text-decoration:none;border-radius:12px;padding:13px 16px;font-weight:800;margin:14px 0">重新從 LINE 開啟餐點進度</a><a href="https://beefsteak5172.github.io/icecream/index.html" style="color:#078f44">回到訂購首頁</a><p style="font-size:12px;color:#78716c;margin-top:22px">若仍無法開啟，請先關閉目前頁面，再從 LINE 聊天室重新點選。</p></div>';
   },5000);
 })();
 </script>
@@ -2392,7 +2392,7 @@ img{-webkit-user-drag:none;user-drag:none}
 const LIFF_ID='待新建LIFF';
 // icecream Worker 代理已部署（2026-12-28 切正式）：請求經代理轉送後端，前端不含後端網址。
 const PROXY_ENDPOINT='https://icecream-proxy.tobehonesttw.workers.dev';
-const TAX=0.05, STORE='冰好日', IMG='./images/';      // 菜單圖片放在 GitHub icecream 的 img 資料夾，檔名與店裡後台相同
+const TAX=0, STORE='冰好日', IMG='./images/';      // 菜單圖片放在 GitHub icecream 的 img 資料夾，檔名與店裡後台相同
 // 雲端菜單沒帶圖片檔名的品項（POS 圖片是內嵌的），用 storeItemId 對應 GitHub img 資料夾的檔名。POS 之後有送檔名就優先用 POS 的。
 const IMGMAP={};
 // 官方帳號加好友網址（v13 起外帶不再要求加好友，這個只留給「加入好友」按鈕備用）
@@ -2405,7 +2405,7 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;'
 const money=n=>'$'+Number(n||0).toLocaleString('en-US');
 const toast=(m,ms)=>{const t=$('toast');t.textContent=m;t.style.display='block';clearTimeout(toast._t);toast._t=setTimeout(()=>t.style.display='none',ms||2200)};
 const imgUrl=n=>n?IMG+encodeURIComponent(String(n).split('/').pop()):'';
-// 手機＝手機 UA 且螢幕短邊 < 600px。不是手機（電腦、平板）＝ Kiosk 模式：按開始點餐就全螢幕，退出全螢幕就關閉網頁。手機不強制全螢幕。
+// 手機＝手機 UA 且螢幕短邊 < 600px。不是手機（電腦、平板）＝ Kiosk 模式：按開始訂購就全螢幕，退出全螢幕就關閉網頁。手機不強制全螢幕。
 const PHONE=/iPhone|iPod|Android.+Mobile/i.test(navigator.userAgent)&&Math.min(screen.width,screen.height)<600;
 const KIOSK=!PHONE;
 const TABLE=(()=>{try{const q=new URLSearchParams(location.search);let t=q.get('table');
@@ -2500,7 +2500,7 @@ async function init(){
   }catch(e){
     console.warn('LIFF',e);
     if(ICECREAM_STANDALONE_PROGRESS){await icecreamStartStandaloneProgress(liffReady);return}
-    if(!DEMO){blockOutside();return}      // 主點餐頁 LIFF 初始化失敗仍不放行
+    if(!DEMO){blockOutside();return}      // 主訂購頁 LIFF 初始化失敗仍不放行
   }
   const d=new Date();S.form.date=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
   loadSlot();
@@ -2741,8 +2741,8 @@ async function icecreamStartStandaloneProgress(liffReady){
 
 function blockOutside(){
   $('app').innerHTML='<div class="wel"><h1>'+esc(STORE)+'</h1><div class="sub">需要完成 LINE 登入才能保護訂單</div>'
-   +'<p style="max-width:420px;margin:0 auto 18px;line-height:1.7;color:#57534e">本頁支援電腦與手機瀏覽器。若未自動跳轉登入，請重新開啟點餐連結；外帶不必先加好友，送單後再把驗證碼傳到官方帳號聊天室。</p>'
-   +'<a class="btn" href="https://liff.line.me/'+LIFF_ID+'">重新開啟點餐</a><p style="margin-top:14px"><a href="'+esc(OA_URL)+'" style="color:#06c755;text-decoration:underline;font-weight:700">開啟官方帳號聊天室</a></p></div>';
+   +'<p style="max-width:420px;margin:0 auto 18px;line-height:1.7;color:#57534e">本頁支援電腦與手機瀏覽器。若未自動跳轉登入，請重新開啟訂購連結；外帶不必先加好友，送單後再把驗證碼傳到官方帳號聊天室。</p>'
+   +'<a class="btn" href="https://liff.line.me/'+LIFF_ID+'">重新開啟訂購</a><p style="margin-top:14px"><a href="'+esc(OA_URL)+'" style="color:#06c755;text-decoration:underline;font-weight:700">開啟官方帳號聊天室</a></p></div>';
 }
 async function refreshFriend(){try{if(typeof liff!=='undefined'&&liff.isInClient&&liff.isInClient()){const f=await liff.getFriendship();S.friend=!!f.friendFlag}}catch(e){}}   // 查是否已加官方帳號好友（v13：只記錄，不再擋單）
 // ===== v14 菜單自動更新（上架／下架／售完／恢復供應） =====
@@ -2754,7 +2754,7 @@ const isOffItem=x=>x.isAvailable===false||x.active===false;
 const offLast=a=>[...a.filter(x=>!x._off),...a.filter(x=>x._off)];   // 上架排前、下架排後，各自維持原順序
 const vis=a=>offLast((a||[]).filter(x=>!isHid(x)).map(x=>isOffItem(x)?{...x,_off:true}:x));   // 隱藏的不顯示；下架的保留並標 _off（規格、選項、加購也一樣）
 const onN=a=>(a||[]).filter(x=>!x._off).length;
-function prepMenu(m){
+function prepMenu(m){m=m&&m.menu&&!m.items?m.menu:m;m.items=Array.isArray(m.items)?m.items:[];m.addons=Array.isArray(m.addons)?m.addons:[];
   m.items.forEach(it=>{if(!it.image&&IMGMAP[it.storeItemId])it.image=IMGMAP[it.storeItemId]});
   m.items=m.items.filter(x=>!isHid(x)).map(it=>{
     const sizes=vis(it.sizes),groups=(it.groups||[]).map(g=>({...g,options:vis(g.options)})).filter(g=>g.options.length);
@@ -2805,11 +2805,11 @@ async function loadMenu(){
   try{
     const r=await (await fetch(PROXY_ENDPOINT+'?action=get_line_menu&_='+Date.now(),{cache:'no-store'})).json();
     if(!r.ok)throw new Error(r.error||'無菜單');
-    if(r.ordering===false){$('app').innerHTML='<div style="padding:40px 24px;text-align:center"><div style="font-size:44px">⏸️</div><h3>目前暫停 LINE 點餐</h3><p class="mut">請洽店員現場點餐，謝謝您。</p></div>';return}
+    if(r.ordering===false){$('app').innerHTML='<div style="padding:40px 24px;text-align:center"><div style="font-size:44px">⏸️</div><h3>目前暫停 LINE 訂購</h3><p class="mut">請洽店員現場訂購，謝謝您。</p></div>';return}
     S.menu=prepMenu(r.menu);S.cat=cats()[0]||'';render();
   }catch(e){$('app').innerHTML='<p style="padding:24px" class="err">菜單載入失敗：'+esc(e.message)+'<br>請稍後重新整理</p>'}
 }
-function welcome(){return `<div class="wel"><h1>${STORE}</h1><div class="sub">LINE 掃碼點餐</div><button class="btn" data-act="start">開始點餐 →</button><div style="position:absolute;left:12px;bottom:calc(10px + env(safe-area-inset-bottom));font-size:12px;color:#78716c">版本 ${VER}　模式：${TABLE?(DEMO?'內用體驗 ':'內用 ')+esc(TABLE):'外帶（沒讀到桌號）'}${KIOSK?'　Kiosk':''}</div></div>`}
+function welcome(){return `<div class="wel"><h1>${STORE}</h1><div class="sub">LINE 掃碼訂購</div><button class="btn" data-act="start">開始訂購 →</button><div style="position:absolute;left:12px;bottom:calc(10px + env(safe-area-inset-bottom));font-size:12px;color:#78716c">版本 ${VER}　模式：${TABLE?(DEMO?'內用體驗 ':'內用 ')+esc(TABLE):'外帶（沒讀到桌號）'}${KIOSK?'　Kiosk':''}</div></div>`}
 const matches=it=>{const q=S.q.trim().toLowerCase();if(!q)return(it.category||'其他')===S.cat;
   return(it.name+' '+(it.category||'')+' '+it.sizes.map(z=>z.name).join(' ')+' '+(it.info||'')).toLowerCase().includes(q)};
 function listHtml(){const items=S.menu.items.filter(matches);
@@ -2937,7 +2937,7 @@ async function setBirthday(){const el=$('bdm'),m=el?Number(el.value):0;if(!(m>=1
   if(S.sheet==='me')sheet()}
 function paintAnn(){const el=document.getElementById('ann');if(!el)return;const o=S.opts||{};let h='';
   if(o.announce)h+='<div style="background:#fef3c7;color:#92400e;font-weight:800;padding:10px 14px;white-space:pre-line;text-align:center">📢 '+esc(o.announce)+'</div>';
-  const x=[];if(o.lastOrder&&o.lastOrder.time&&(!S.table||o.lastOrder.dine))x.push(o.lastOrder.passed?'⏰ 已過今日最後點餐時間 '+o.lastOrder.time:'⏰ 今日最後點餐 '+o.lastOrder.time);if(o.prepMin>0)x.push('⏱ 目前備餐約 '+o.prepMin+' 分鐘');
+  const x=[];if(o.lastOrder&&o.lastOrder.time&&(!S.table||o.lastOrder.dine))x.push(o.lastOrder.passed?'⏰ 已過今日最後訂購時間 '+o.lastOrder.time:'⏰ 今日最後訂購 '+o.lastOrder.time);if(o.prepMin>0)x.push('⏱ 目前備餐約 '+o.prepMin+' 分鐘');
   if(x.length)h+='<div style="background:#e0f2fe;color:#075985;font-weight:800;padding:8px 14px;text-align:center">'+x.map(esc).join('　')+'</div>';
   el.innerHTML=h}
 async function loadSlot(){try{const r=await (await fetch(PROXY_ENDPOINT+'?action=get_pickup_slot&_='+Date.now(),{cache:'no-store'})).json();if(r&&r.ok){S.opts=r;paintAnn()}}catch(e){}}
@@ -2948,7 +2948,7 @@ function takeHtml(){
   let h=`<div class="fld"><label>取餐方式</label><div style="display:flex;gap:8px">${tb('pickup','🛍️ 外帶自取')}${tb('delivery','🛵 外送（自行叫外送）')}</div></div>`;
   if(!o)return h+'<p class="mut">正在取得取餐時段…</p>';
   if(o.announce)h='<div style="background:#fef3c7;border-radius:10px;padding:10px 12px;margin:0 0 10px;font-weight:800;color:#92400e;white-space:pre-line">📢 '+esc(o.announce)+'</div>'+h;
-  if(pz[ty]){const lo=o.lastOrder&&o.lastOrder.passed;return h+'<p class="err">'+(lo?'已過今日最後點餐時間 '+esc(o.lastOrder.time)+'，外帶與外送已收單，請洽店員':'目前暫停'+(ty==='delivery'?'外送':'外帶')+'，請改選'+(ty==='delivery'?'外帶自取':'外送')+'或洽店員')+'</p>'}
+  if(pz[ty]){const lo=o.lastOrder&&o.lastOrder.passed;return h+'<p class="err">'+(lo?'已過今日最後訂購時間 '+esc(o.lastOrder.time)+'，外帶與外送已收單，請洽店員':'目前暫停'+(ty==='delivery'?'外送':'外帶')+'，請改選'+(ty==='delivery'?'外帶自取':'外送')+'或洽店員')+'</p>'}
   if(!o.open)return h+`<p class="err">${esc(o.message||'目前未開放預訂')}</p>`+(o.hoursToday?`<p class="mut">${esc(o.hoursToday)}</p>`:'');
   const s=o.slot||{};
   h+=`<div class="fld"><label>${ty==='delivery'?'外送員取餐時段':'取餐時段'}</label><div style="padding:10px 12px;background:#f5f5f4;border-radius:8px;font-weight:800">${esc(s.date)} ${esc(s.time)}–${esc(s.end)}</div><div class="mut" style="font-size:12px;margin-top:2px">由系統依目前時間自動安排（最快為 2 小時後的整點），無法自選。${o.hoursToday?esc(o.hoursToday):''}</div></div>`;
@@ -2979,7 +2979,7 @@ function cartSheet(){
   ${S.cart.map((l,i)=>`<div class="ln"><div><b>${esc(l.name)}</b><div class="d">${esc(l.desc)}</div><div class="d">${money(l.unit)} × ${l.qty}</div></div><div><button class="opt" data-cq="${i}|-1">−</button> <b>${l.qty}</b> <button class="opt" data-cq="${i}|1">＋</button><br><button class="opt err" style="margin-top:6px" data-rm="${i}">移除</button></div></div>`).join('')||'<p class="mut">購物車是空的</p>'}
   <div class="tot"><span>小計（未稅）</span><span>${money(t)}</span>${dsc?`<span style="color:var(--ok)">🎁 ${esc(S.offer.eligible.label)}</span><span style="color:var(--ok)">-${money(dsc)}</span>`:''}<span>營業稅 ${TAX*100}%</span><span>${money(tax)}</span><span>應付總額</span><span>${money(tx+tax)}</span></div>
   <div class="fld"><label>姓名</label><input data-f="name" value="${esc(f.name||'')}" maxlength="30"></div>
-  ${S.table?'':`<div style="margin-top:14px;padding:8px 10px;background:#fffbeb;border:1px dashed var(--pri);border-radius:8px;color:var(--pri);font-weight:700;font-size:14px">（內用不必填寫以下外帶／外送資訊↓）<div class="mut" style="font-weight:400;font-size:12px;margin-top:2px">內用請掃桌上 QR Code 點餐</div></div>`}
+  ${S.table?'':`<div style="margin-top:14px;padding:8px 10px;background:#fffbeb;border:1px dashed var(--pri);border-radius:8px;color:var(--pri);font-weight:700;font-size:14px">（內用不必填寫以下外帶／外送資訊↓）<div class="mut" style="font-weight:400;font-size:12px;margin-top:2px">內用請掃桌上 QR Code 訂購</div></div>`}
   ${S.table?'':`<div class="fld"><label>手機（必填，09 開頭 10 碼）</label><input data-f="phone" type="tel" inputmode="numeric" maxlength="10" value="${esc(f.phone)}"></div>`}
   ${S.table?`<p class="mut">內用：桌號 <b>${esc(S.table)}</b>，同桌的朋友掃同一個 QR 一起點，單會合併給廚房。</p>${DEMO?'<p style="color:#92400e;font-weight:700">🧪 體驗版：按送出只會顯示假的驗證碼，不會真的送單。</p>':''}`:`${takeHtml()}`}
   <div class="fld"><label>備註（選填）</label><textarea data-f="note" rows="2" maxlength="200">${esc(f.note)}</textarea></div>
@@ -3040,11 +3040,11 @@ async function submit(){
     if(r.ok){pendingSubmitPayload='';pendingSubmitFingerprint='';pendingSubmitRequestId='';try{sessionStorage.removeItem('icecream_pending_submit_v1')}catch(e){}S.done=r;recProg(r);S.cart=[];S.sheet='done';S.busy=false;render();return}
     S.err=r.message||r.error||'送出失敗';
     if(r.slot&&S.opts){S.opts.open=true;S.opts.slot=r.slot}   // v24：取餐時段滾動了，改顯示新的，請客人重新確認
-    if(/菜單已更新/.test(S.err)){S.cart=[];S.sheet='';S.busy=false;await loadMenu();alert('菜單剛更新過，購物車已清空，請重新點餐。');return}
+    if(/菜單已更新/.test(S.err)){S.cart=[];S.sheet='';S.busy=false;await loadMenu();alert('菜單剛更新過，購物車已清空，請重新訂購。');return}
   }catch(e){S.err=e&&e.message==='SECURE_UUID_UNAVAILABLE'?'無法安全建立送單識別碼，請更新瀏覽器後再試':'網路異常，請稍後再試'}
   S.busy=false;sheet();
 }
-// ===== 餐點進度頁（progress.html）：送單後把單記進 icecream_prog，進度頁與點餐頁共用 =====
+// ===== 餐點進度頁（progress.html）：送單後把單記進 icecream_prog，進度頁與訂購頁共用 =====
 function progUrl(no,table,wt,code,ts){return 'https://liff.line.me/'+LIFF_ID+'?go=progress'}
 function recProg(d){try{if(!d||!d.orderNumber||DEMO)return;const K='icecream_prog';let l=JSON.parse(localStorage.getItem(K)||'[]');if(!Array.isArray(l))l=[];
   if(!l.some(o=>o&&o.no===d.orderNumber)){l.push({no:d.orderNumber,table:S.table||'',ts:Date.now(),wt:d.watch||'',code:d.verifyCode||'',ty:d.orderType||'',hm:d.holdMin||0});localStorage.setItem(K,JSON.stringify(l))}}catch(e){}}
@@ -3052,7 +3052,7 @@ function openProg(url){if(window.__progOpen)return;window.__progOpen=true;
   const w=document.createElement('div');w.style.cssText='position:fixed;inset:0;z-index:100000;background:#fafaf9';
   w.innerHTML='<iframe src="'+url+'" allow="autoplay; screen-wake-lock; vibrate" style="width:100%;height:100%;border:0;display:block"></iframe>';
   document.body.appendChild(w);
-  const off=ev=>{if(ev.data!=='icecream-prog-close')return;window.removeEventListener('message',off);window.__progOpen=false;w.remove();setTimeout(leaveKiosk,300)};   // 進度頁按「知道了」即關閉進度視窗並結束點餐頁
+  const off=ev=>{if(ev.data!=='icecream-prog-close')return;window.removeEventListener('message',off);window.__progOpen=false;w.remove();setTimeout(leaveKiosk,300)};   // 進度頁按「知道了」即關閉進度視窗並結束訂購頁
   window.addEventListener('message',off)}
 window.addEventListener('message',ev=>{const m=ev.data;if(!m||m.type!=='icecream-prog-external'||typeof m.url!=='string')return;   // v21：進度頁請求用手機瀏覽器開啟（LINE 內建瀏覽器收不到鎖屏推播）
   try{const u=new URL(m.url,location.href);if(u.origin!==location.origin)return;
@@ -3151,7 +3151,7 @@ function goStart(){
   if(!KIOSK)return;
   const on=!!(document.fullscreenElement||document.webkitFullscreenElement);
   if(on)S.fs=true;
-  else if(S.fs&&S.started){if(COARSE){S.fs=false;goStart()}else leaveKiosk()}   // 觸控平板：手指從邊緣滑動也會退出全螢幕，不能直接關頁；改回到歡迎畫面並清空購物車，客人按「開始點餐」才重新進全螢幕（電腦按 ESC／F11 仍直接關閉）     // 確實進過全螢幕才會觸發，不支援全螢幕的裝置不會被誤關
+  else if(S.fs&&S.started){if(COARSE){S.fs=false;goStart()}else leaveKiosk()}   // 觸控平板：手指從邊緣滑動也會退出全螢幕，不能直接關頁；改回到歡迎畫面並清空購物車，客人按「開始訂購」才重新進全螢幕（電腦按 ESC／F11 仍直接關閉）     // 確實進過全螢幕才會觸發，不支援全螢幕的裝置不會被誤關
 }));
 // 小螢幕自動收合：主頁往下滑收起搜尋列＋分類列；品項頁往下滑收起標題列＋數量列（往上滑／回到頂端再出現）
 (function(){const small=()=>innerWidth<760;let y0=0;
@@ -3276,7 +3276,7 @@ async function check(){
     for(const w of l.slice()){
       let r;const ctl=new AbortController();const to=setTimeout(()=>ctl.abort(),10000);
       try{r=await (await fetch(PROXY_ENDPOINT,{method:'POST',signal:ctl.signal,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'line_order_status',orderNo:w.no,idToken:tk,watch:w.wt||'',v:2})})).json()}catch(e){say('🔔 '+w.no+'：連線失敗 '+tm());continue}finally{clearTimeout(to)}
-      if(r.off){say('🔔 點餐已暫停，通知暫停 '+tm());continue}
+      if(r.off){say('🔔 訂購已暫停，通知暫停 '+tm());continue}
       if(!r.ok){say('🔔 '+w.no+'：'+(r.error||'錯誤')+' '+tm());if(/找不到|格式/.test(r.error||''))save(load().filter(x=>x.no!==w.no));continue}
       say('🔔 追蹤 '+w.no+'：'+({HOLD:'待驗證',WAIT:'等待中',PREP:'準備中',DONE:'完成',HANDED:'已交給外送員',END:'已結束',EXPIRED:'已逾時'}[r.state]||r.state)+'（'+tm()+'）'+(w.wt?'':' [無追蹤碼]'));
       if(r.state==='HANDED'||r.state==='END'||r.state==='EXPIRED'){save(load().filter(x=>x.no!==w.no));continue}   // v24：外送已交接／靜默完成／驗證逾時：清掉追蹤，不響鈴
@@ -3293,7 +3293,7 @@ const wasAcked=no=>{try{return(JSON.parse(localStorage.getItem('icecream_acked')
 let toastBox=null,ringing=false;
 function pendingToast(){
   let a=pendingLoad();
-  if(!a.length){if(toastBox)toastBox.remove();toastBox=null;stopRing();ringing=false;clearInterval(titleT);document.title='冰好日 LINE 點餐';return}
+  if(!a.length){if(toastBox)toastBox.remove();toastBox=null;stopRing();ringing=false;clearInterval(titleT);document.title='冰好日 LINE 訂購';return}
   const x=a[0],pickupNo=String(x.no||'').split('-').pop();
   const msg=x.table?('桌 '+esc(x.table)+' 請取餐並買單。本店不收服務費，用完餐請幫忙回收餐具'):'您的餐點好了，請來取餐';
   const ref=x.table?('訂單 '+esc(x.no)):('取餐號 '+esc(pickupNo));
@@ -3307,7 +3307,7 @@ function pendingToast(){
     +'<button type="button" data-pickup-ack style="width:100%;padding:12px;border:0;border-radius:11px;background:#b45309;color:#fff;font-size:16px;font-weight:800">知道了</button>'
     +'<div style="font-size:11px;color:#78716c;text-align:center;margin-top:7px">按下「知道了」即可停止鈴聲</div>';
   const ack=toastBox.querySelector('[data-pickup-ack]');
-  ack.onclick=()=>{const now=pendingLoad();const gone=now.shift();if(gone)ackMark(gone.no);pendingSave(now);if(now.length){pendingToast()}else{if(toastBox)toastBox.remove();toastBox=null;stopRing();ringing=false;clearInterval(titleT);document.title='冰好日 LINE 點餐';
+  ack.onclick=()=>{const now=pendingLoad();const gone=now.shift();if(gone)ackMark(gone.no);pendingSave(now);if(now.length){pendingToast()}else{if(toastBox)toastBox.remove();toastBox=null;stopRing();ringing=false;clearInterval(titleT);document.title='冰好日 LINE 訂購';
     if(!ICECREAM_STANDALONE_PROGRESS&&!load().length&&!(S.cart&&S.cart.length))setTimeout(leaveKiosk,300)}};   // 按「知道了」後，沒有其他追蹤中的單、購物車也是空的 → 關閉網頁
 }
 function presentPending(sendSystem){
@@ -3320,7 +3320,7 @@ function presentPending(sendSystem){
   }
   pendingToast();
   if(!ringing){ringing=true;startRing()}
-  clearInterval(titleT);let n=0;titleT=setInterval(()=>{document.title=n++%2?'冰好日 LINE 點餐':'🍽️ 餐點好了！'},800);
+  clearInterval(titleT);let n=0;titleT=setInterval(()=>{document.title=n++%2?'冰好日 LINE 訂購':'🍽️ 餐點好了！'},800);
 }
 async function ready(no,table){
   if(wasAcked(no))return;   // 已在進度頁按過「知道了」就不再響
@@ -3330,7 +3330,7 @@ async function ready(no,table){
   presentPending(true);
 }
 window.__icecreamNotifyMealReady=(no,table)=>ready(no,table);
-// 重新開啟／回到點餐頁時，恢復尚未確認的取餐通知。
+// 重新開啟／回到訂購頁時，恢復尚未確認的取餐通知。
 if(pendingLoad().length)presentPending(false);
 setInterval(check,POLL);setTimeout(check,2000);
 // 內用：驗證碼通過後，手機自動切到餐點進度（客人正在加點、購物車有東西時不跳走，清空後才跳）
@@ -3343,7 +3343,7 @@ async function dineAutoProgress(){
   const ctl=new AbortController(),to=setTimeout(()=>ctl.abort(),10000);
   try{
     const r=await (await fetch(PROXY_ENDPOINT,{method:'POST',signal:ctl.signal,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action:'line_order_status',orderNo:d.orderNumber,watch:d.watch,v:2})})).json();
-    // 查詢期間客人可能又開始點餐，跳轉前再確認一次
+    // 查詢期間客人可能又開始訂購，跳轉前再確認一次
     if(r&&r.ok&&['WAIT','PREP','DONE','END'].includes(r.state)&&S.done===d&&!S.busy&&!S.sel&&!S.cart.length&&(S.sheet==='done'||S.sheet===''))
       location.replace(location.pathname+'?go=progress&back='+encodeURIComponent(S.table));
     else if(r&&r.ok&&r.state==='EXPIRED')d.hold=false;
